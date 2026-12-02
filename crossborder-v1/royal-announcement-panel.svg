@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1640 270">
+<defs>
+ <linearGradient id="velvet" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#7c1028"/><stop offset=".22" stop-color="#5d071b"/><stop offset=".5" stop-color="#8b142d"/><stop offset=".78" stop-color="#570617"/><stop offset="1" stop-color="#31030e"/></linearGradient>
+ <radialGradient id="glow"><stop stop-color="#bd3445" stop-opacity=".48"/><stop offset="1" stop-color="#4c0617" stop-opacity="0"/></radialGradient>
+ <pattern id="damask" width="130" height="130" patternUnits="userSpaceOnUse"><path d="M65 8 C95 35 95 55 65 65 C35 55 35 35 65 8ZM65 122 C35 95 35 75 65 65 C95 75 95 95 65 122Z" fill="none" stroke="#e9b96a" stroke-opacity=".12" stroke-width="2"/><path d="M8 65 Q38 38 65 65 Q38 92 8 65ZM122 65 Q92 38 65 65 Q92 92 122 65Z" fill="none" stroke="#e9b96a" stroke-opacity=".1" stroke-width="2"/></pattern>
+</defs>
+<rect x="0" y="0" width="1640" height="270" rx="42" fill="url(#velvet)"/>
+<rect x="8" y="8" width="1624" height="254" rx="36" fill="url(#glow)"/>
+<rect x="0" y="0" width="1640" height="270" rx="42" fill="url(#damask)"/>
+<rect x="7" y="7" width="1626" height="256" rx="36" fill="none" stroke="#e9c16f" stroke-width="5"/>
+<rect x="17" y="17" width="1606" height="236" rx="30" fill="none" stroke="#6e3515" stroke-width="3"/>
+<path d="M52 38 Q80 18 108 38 M1532 38 Q1560 18 1588 38 M52 232 Q80 252 108 232 M1532 232 Q1560 252 1588 232" fill="none" stroke="#f1cf83" stroke-width="4" opacity=".8"/>
+</svg>
