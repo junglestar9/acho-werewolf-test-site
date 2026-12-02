@@ -71,7 +71,7 @@ body:has(#screen:not(.hidden)) main{width:100%;max-width:none!important;margin:0
 #gameSessionControls button:not(:disabled):hover{background:#a17a36!important}
 .summary-panels-row{display:block!important}.summary-panels-row>.phase-controls{min-width:0;margin:18px 0}.summary-panels-row .summary-content{min-width:0;overflow-wrap:anywhere}@media(max-width:700px){.summary-panels-row{grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:8px}.summary-panels-row>.phase-controls{padding:9px 8px}.summary-panels-row>.phase-controls h3{font-size:15px}}.night-history-panel{border-color:#596782;background:linear-gradient(110deg,#202b40,#202a3c)}.night-history-panel .summary-line{background:#151c2a;border:1px solid #3e4960}.night-record-card{padding:12px 14px!important}.night-record-title{display:block;margin-bottom:9px;color:#f0d18e!important;font-size:15px}.night-record-rows{display:grid;gap:7px}.night-record-row{display:grid;grid-template-columns:92px minmax(0,1fr);gap:10px;align-items:start;line-height:1.55}.night-record-row>b{color:#aebbd0;white-space:nowrap}.night-record-row>span{min-width:0;overflow-wrap:anywhere;color:#eef1f8}@media(max-width:520px){.night-record-row{grid-template-columns:78px minmax(0,1fr);gap:7px}}.night-record-separator{grid-column:1/-1;height:1px;background:linear-gradient(90deg,transparent,#68758d 12%,#68758d 88%,transparent);margin:3px 0}.night-detail-line{display:grid;gap:10px;align-items:start;padding:2px 0;line-height:1.5}.night-vote-line{grid-template-columns:minmax(0,max-content) 28px minmax(0,max-content);width:fit-content;max-width:100%;justify-content:start;column-gap:8px}.night-vote-line i{font-style:normal;color:#d0a85c;text-align:center}.night-vote-line span{min-width:0;overflow-wrap:anywhere}.night-count-line{grid-template-columns:minmax(110px,180px) auto;justify-content:start}.night-count-line span:last-child{text-align:left}.night-record-row>span:has(.night-detail-line){display:grid;gap:2px}.night-detail-line span{overflow-wrap:anywhere}.night-seer-line{display:block;line-height:1.55}.night-seer-line>span{min-width:0;overflow-wrap:anywhere}.player-role-status{display:flex;align-items:center;gap:10px;flex-wrap:wrap;margin:12px 0 16px}.player-role-status #role{margin:0;font-size:24px}.player-status-chip{display:inline-flex;align-items:center;padding:5px 12px;border:1px solid #3b9b70;border-radius:20px;background:#173b31;color:#8ff0b7;font-size:14px;font-weight:800}.player-status-chip.is-out{border-color:#a65d65;background:#40252d;color:#ffb2b7}.day-vote-card{padding:12px 14px;margin:10px 0;border:1px solid #46536b;border-radius:12px;background:linear-gradient(145deg,#202a3c,#171f2e)}.day-vote-title{font-size:15px;font-weight:850;color:#f1d69a;padding-bottom:9px;border-bottom:1px solid #46536b;margin-bottom:9px}.day-vote-section{display:grid;grid-template-columns:76px minmax(0,1fr);gap:8px;padding:7px 0;border-bottom:1px solid #344056;align-items:start}.day-vote-section:last-child{border-bottom:0}.day-vote-label{color:#aebbd0;font-weight:750}.day-vote-values{min-width:0;overflow-wrap:anywhere;line-height:1.75}.day-vote-ballot{display:grid;grid-template-columns:repeat(auto-fit,minmax(190px,1fr));gap:4px 14px}.day-vote-item{white-space:normal}.day-vote-counts{display:flex;flex-wrap:wrap;gap:6px}.day-vote-count{padding:3px 9px;border-radius:7px;background:#303d54;color:#f4e2b5;white-space:nowrap}.day-vote-result{color:#ffd78b;font-weight:800}@media(max-width:480px){.day-vote-section{grid-template-columns:68px minmax(0,1fr)}.day-vote-ballot{grid-template-columns:1fr}}.acho-topbar{display:flex;align-items:center;justify-content:space-between;gap:16px;margin-bottom:10px}.acho-topbar h1{margin-bottom:4px}.acho-topbar p{margin-top:0}.credential-top-button{white-space:nowrap;flex-shrink:0}@media(max-width:520px){.acho-topbar{align-items:flex-start;flex-direction:column;gap:8px}.credential-top-button{align-self:flex-end}}
 /* Projection-only background image: leave host and player views unchanged */
-#screen:not(.hidden){background-image:linear-gradient(rgba(5,12,30,.34),rgba(5,12,30,.48)),url("./%E7%8B%BC%E4%BA%BA%E4%B9%8B%E5%A4%9C%EF%BC%9A%E6%9C%88%E4%B8%8B%E5%93%A5%E7%89%B9%E6%9D%91%E5%BA%84.png")!important;background-size:cover!important;background-position:center center!important;background-repeat:no-repeat!important}
+#screen:not(.hidden){background-image:linear-gradient(rgba(5,12,30,.34),rgba(5,12,30,.48)),url("https://raw.githubusercontent.com/junglestar9/acho-werewolf-test/feature/room-creation-dual-host/crossborder-v1/%E7%8B%BC%E4%BA%BA%E4%B9%8B%E5%A4%9C%EF%BC%9A%E6%9C%88%E4%B8%8B%E5%93%A5%E7%89%B9%E6%9D%91%E5%BA%84.png")!important;background-size:cover!important;background-position:center center!important;background-repeat:no-repeat!important}
 
 .screen-vote-target{margin-top:5px;padding:4px 8px;border-radius:8px;background:rgba(7,17,42,.78);border:1px solid rgba(231,194,105,.42);color:#ffe3a0;font-size:clamp(12px,1.2vw,16px);font-weight:800;line-height:1.35}
 /* Keep host room status row visible in the host console */
@@ -81,7 +81,7 @@ body:has(#screen:not(.hidden)) main{width:100%;max-width:none!important;margin:0
 /* The table stage is a section and inherits global section card styling. Clear that card. */
 #screen .screen-table-stage{background:transparent!important;border:0!important;border-radius:0!important;box-shadow:none!important;padding:0!important;margin:0!important}
 /* Remove inherited panel fill and old radial fills from projection canvas */
-#screen:not(.hidden){background:linear-gradient(90deg,rgba(4,10,27,.84),rgba(5,12,30,.25) 24%,rgba(5,12,30,.18) 76%,rgba(4,10,27,.84)),linear-gradient(rgba(5,12,30,.2),rgba(5,12,30,.35)),url("./%E7%8B%BC%E4%BA%BA%E4%B9%8B%E5%A4%9C%EF%BC%9A%E6%9C%88%E4%B8%8B%E5%93%A5%E7%89%B9%E6%9D%91%E5%BA%84.png") center/cover no-repeat!important;box-shadow:none!important;border:0!important;border-radius:0!important}
+#screen:not(.hidden){background:linear-gradient(90deg,rgba(4,10,27,.84),rgba(5,12,30,.25) 24%,rgba(5,12,30,.18) 76%,rgba(4,10,27,.84)),linear-gradient(rgba(5,12,30,.2),rgba(5,12,30,.35)),url("https://raw.githubusercontent.com/junglestar9/acho-werewolf-test/feature/room-creation-dual-host/crossborder-v1/%E7%8B%BC%E4%BA%BA%E4%B9%8B%E5%A4%9C%EF%BC%9A%E6%9C%88%E4%B8%8B%E5%93%A5%E7%89%B9%E6%9D%91%E5%BA%84.png") center/cover no-repeat!important;box-shadow:none!important;border:0!important;border-radius:0!important}
 /* Fit the complete broadcast composition inside the viewport */
 body:has(#screen:not(.hidden)){padding:0!important;overflow:hidden!important}
 body:has(#screen:not(.hidden)) main{width:100vw!important;max-width:none!important;margin:0!important}
@@ -102,7 +102,7 @@ body:has(#screen:not(.hidden)) main{width:100vw!important;max-width:none!importa
  #screen .screen-player{width:clamp(60px,14vw,86px)!important;min-height:72px!important}
 }
 /* Acho round-table broadcast layout */
-#screen:not(.hidden){display:flex!important;flex-direction:column;justify-content:space-between;gap:clamp(10px,1.5vh,22px);min-height:100vh!important;height:100vh;padding:clamp(18px,2.2vw,36px)!important;background-image:linear-gradient(90deg,rgba(4,10,27,.84),rgba(5,12,30,.25) 24%,rgba(5,12,30,.18) 76%,rgba(4,10,27,.84)),linear-gradient(rgba(5,12,30,.2),rgba(5,12,30,.35)),url("./%E7%8B%BC%E4%BA%BA%E4%B9%8B%E5%A4%9C%EF%BC%9A%E6%9C%88%E4%B8%8B%E5%93%A5%E7%89%B9%E6%9D%91%E5%BA%84.png")!important;background-size:cover!important;background-position:center!important;}
+#screen:not(.hidden){display:flex!important;flex-direction:column;justify-content:space-between;gap:clamp(10px,1.5vh,22px);min-height:100vh!important;height:100vh;padding:clamp(18px,2.2vw,36px)!important;background-image:linear-gradient(90deg,rgba(4,10,27,.84),rgba(5,12,30,.25) 24%,rgba(5,12,30,.18) 76%,rgba(4,10,27,.84)),linear-gradient(rgba(5,12,30,.2),rgba(5,12,30,.35)),url("https://raw.githubusercontent.com/junglestar9/acho-werewolf-test/feature/room-creation-dual-host/crossborder-v1/%E7%8B%BC%E4%BA%BA%E4%B9%8B%E5%A4%9C%EF%BC%9A%E6%9C%88%E4%B8%8B%E5%93%A5%E7%89%B9%E6%9D%91%E5%BA%84.png")!important;background-size:cover!important;background-position:center!important;}
 #screen:not(.hidden)::before{inset:12px;border-radius:18px}
 #screen:not(.hidden)::after{display:none}
 .screen-header{display:flex;align-items:center;justify-content:space-between;gap:16px;position:relative;z-index:2;min-height:54px;padding:0 clamp(8px,1.5vw,22px)}
@@ -403,7 +403,7 @@ body:has(#screen:not(.hidden)) main{height:100vh!important;min-height:100vh!impo
  background:
   linear-gradient(90deg,rgba(2,7,22,.62),rgba(3,10,28,.08) 25%,rgba(3,10,28,.08) 75%,rgba(2,7,22,.62)),
   linear-gradient(180deg,rgba(2,8,24,.12),rgba(3,9,26,.3)),
-  url("./%E7%8B%8C%E4%BA%BA%E4%B9%8B%E5%A4%9C%EF%BC%9A%E6%9C%88%E4%B8%8B%E5%93%A5%E7%89%B9%E6%9D%91%E5%BA%84.png") center/cover no-repeat!important;
+  url("https://raw.githubusercontent.com/junglestar9/acho-werewolf-test/feature/room-creation-dual-host/crossborder-v1/%E7%8B%8C%E4%BA%BA%E4%B9%8B%E5%A4%9C%EF%BC%9A%E6%9C%88%E4%B8%8B%E5%93%A5%E7%89%B9%E6%9D%91%E5%BA%84.png") center/cover no-repeat!important;
 }
 #screen.preset-two .screen-header{flex:0 0 auto;min-height:clamp(42px,6vh,68px)!important;padding:0 clamp(8px,1.2vw,18px)!important}
 #screen.preset-two .screen-brand{font-size:clamp(22px,2.8vw,42px)!important;text-shadow:0 2px 8px #000,0 0 22px #d7ad61}
@@ -452,7 +452,7 @@ body:has(#screen:not(.hidden)) main{height:100vh!important;min-height:100vh!impo
  background-image:
   radial-gradient(ellipse at 50% 43%,rgba(31,69,131,.22),transparent 48%),
   linear-gradient(90deg,rgba(2,7,21,.18),transparent 22%,transparent 78%,rgba(2,7,21,.18)),
-  url("./%E7%8B%8C%E4%BA%BA%E4%B9%8B%E5%A4%9C%EF%BC%9A%E6%9C%88%E4%B8%8B%E5%93%A5%E7%89%B9%E6%9D%91%E5%BA%84.png") center/cover no-repeat!important;
+  url("https://raw.githubusercontent.com/junglestar9/acho-werewolf-test/feature/room-creation-dual-host/crossborder-v1/%E7%8B%8C%E4%BA%BA%E4%B9%8B%E5%A4%9C%EF%BC%9A%E6%9C%88%E4%B8%8B%E5%93%A5%E7%89%B9%E6%9D%91%E5%BA%84.png") center/cover no-repeat!important;
 }
 #screen.preset-two:before{content:"";position:absolute;inset:0;z-index:0;pointer-events:none;background:
  radial-gradient(ellipse at 50% 50%,transparent 0 43%,rgba(3,8,22,.18) 72%,rgba(2,6,18,.72) 100%),
@@ -695,7 +695,7 @@ body:has(#screen.preset-two:not(.hidden)) main{
 
 
 /* Royal banquet hall: dedicated scene composition for preset two */
-#screen.preset-two:not(.hidden){background:#06122b url("./royal-banquet-hall.svg") center/100% 100% no-repeat!important;border:0!important;border-radius:0!important;box-shadow:none!important}
+#screen.preset-two:not(.hidden){background:#06122b url("https://raw.githubusercontent.com/junglestar9/acho-werewolf-test/feature/room-creation-dual-host/crossborder-v1/royal-banquet-hall.svg") center/100% 100% no-repeat!important;border:0!important;border-radius:0!important;box-shadow:none!important}
 #screen.preset-two:before,#screen.preset-two:after{display:none!important}
 #screen.preset-two .screen-header{position:absolute!important;z-index:8!important;top:2.2%!important;left:2.2%!important;right:2.2%!important;height:9%!important;min-height:0!important;padding:0!important;pointer-events:none}
 #screen.preset-two .screen-brand{font-family:Georgia,"Noto Serif SC",serif!important;font-size:clamp(20px,2.8vw,42px)!important;letter-spacing:.08em!important;color:#f5dca6!important;text-shadow:0 2px 8px #000,0 0 22px #d9ad61!important}
@@ -1022,7 +1022,7 @@ body:has(#screen.preset-three:not(.hidden)) main{
 #screen.preset-three:not(.hidden){
  background:
   linear-gradient(180deg,rgba(32,7,18,.22),rgba(26,6,16,.12) 48%,rgba(17,5,12,.48)),
-  url("./royal-ballroom-background.jpg?v=clear-title-20261201") center center/cover no-repeat!important;
+  url("https://raw.githubusercontent.com/junglestar9/acho-werewolf-test/feature/room-creation-dual-host/crossborder-v1/royal-ballroom-background.jpg?v=clear-title-20261201") center center/cover no-repeat!important;
 }
 #screen.preset-three:not(.hidden)::before{
  border:4px double rgba(244,211,139,.94)!important;
@@ -1222,7 +1222,7 @@ body:has(#screen.preset-three:not(.hidden)) main{
  aspect-ratio:16/9!important;margin:0!important;box-sizing:border-box!important;
  background:
   linear-gradient(180deg,rgba(32,7,18,.22),rgba(26,6,16,.12) 48%,rgba(17,5,12,.48)),
-  url("./royal-ballroom-background.jpg?v=clear-title-20261201") center center/cover no-repeat!important;
+  url("https://raw.githubusercontent.com/junglestar9/acho-werewolf-test/feature/room-creation-dual-host/crossborder-v1/royal-ballroom-background.jpg?v=clear-title-20261201") center center/cover no-repeat!important;
 }
 #screen.preset-three:not(.hidden)::before{
  border:4px double rgba(244,211,139,.94)!important;
@@ -1250,61 +1250,61 @@ body:has(#screen.preset-three:not(.hidden)) main{
 /* Royal Ball player-card asset integration — preset three only */
 #screen.preset-three:not(.hidden) .screen-player.royal-player-card{
   border:0!important;border-radius:0!important;
-  background-image:url("./royal-ballroom-assets/05_card_background_burgundy.png")!important;
+  background-image:url("https://raw.githubusercontent.com/junglestar9/acho-werewolf-test/feature/room-creation-dual-host/crossborder-v1/royal-ballroom-assets/05_card_background_burgundy.png")!important;
   background-size:100% 100%!important;background-position:center!important;background-repeat:no-repeat!important;
   box-shadow:none!important;overflow:visible!important;
 }
 #screen.preset-three:not(.hidden) .screen-player.royal-player-card::before{
   content:""!important;position:absolute!important;inset:-3px!important;z-index:0!important;
   border:0!important;border-radius:0!important;box-shadow:none!important;
-  background-image:url("./royal-ballroom-assets/01_frame_alive_gold.png")!important;
+  background-image:url("https://raw.githubusercontent.com/junglestar9/acho-werewolf-test/feature/room-creation-dual-host/crossborder-v1/royal-ballroom-assets/01_frame_alive_gold.png")!important;
   background-size:100% 100%!important;background-position:center!important;background-repeat:no-repeat!important;
   pointer-events:none!important;
 }
 #screen.preset-three:not(.hidden) .screen-player.royal-player-card.is-speaking::before{
-  background-image:url("./royal-ballroom-assets/02_frame_speaking_gold_glow.png")!important;
+  background-image:url("https://raw.githubusercontent.com/junglestar9/acho-werewolf-test/feature/room-creation-dual-host/crossborder-v1/royal-ballroom-assets/02_frame_speaking_gold_glow.png")!important;
 }
 #screen.preset-three:not(.hidden) .screen-player.royal-player-card.is-vote-target:not(.is-speaking)::before{
-  background-image:url("./royal-ballroom-assets/03_frame_voted_red_glow.png")!important;
+  background-image:url("https://raw.githubusercontent.com/junglestar9/acho-werewolf-test/feature/room-creation-dual-host/crossborder-v1/royal-ballroom-assets/03_frame_voted_red_glow.png")!important;
 }
 #screen.preset-three:not(.hidden) .screen-player.royal-player-card.is-dead::before{
-  background-image:url("./royal-ballroom-assets/04_frame_eliminated_silver.png")!important;
+  background-image:url("https://raw.githubusercontent.com/junglestar9/acho-werewolf-test/feature/room-creation-dual-host/crossborder-v1/royal-ballroom-assets/04_frame_eliminated_silver.png")!important;
 }
 #screen.preset-three:not(.hidden) .screen-player.royal-player-card::after{
   content:""!important;position:absolute!important;z-index:2!important;
   left:50%!important;bottom:-3px!important;top:auto!important;transform:translateX(-50%)!important;
   width:38%!important;height:13%!important;
-  background:url("./royal-ballroom-assets/14_bottom_crest.png") center/contain no-repeat!important;
+  background:url("https://raw.githubusercontent.com/junglestar9/acho-werewolf-test/feature/room-creation-dual-host/crossborder-v1/royal-ballroom-assets/14_bottom_crest.png") center/contain no-repeat!important;
   color:transparent!important;text-shadow:none!important;pointer-events:none!important;
 }
 #screen.preset-three:not(.hidden) .screen-player.royal-player-card .screen-seat{
   width:clamp(34px,3.5vw,52px)!important;height:clamp(28px,2.7vw,40px)!important;font-size:clamp(12px,1.25vw,18px)!important;
   aspect-ratio:auto!important;border:0!important;border-radius:0!important;
-  background:url("./royal-ballroom-assets/06_number_plate_gold.png") center/100% 100% no-repeat!important;
+  background:url("https://raw.githubusercontent.com/junglestar9/acho-werewolf-test/feature/room-creation-dual-host/crossborder-v1/royal-ballroom-assets/06_number_plate_gold.png") center/100% 100% no-repeat!important;
   color:#fff2c9!important;text-shadow:0 1px 3px #4b1a0c!important;
   box-shadow:none!important;
 }
 #screen.preset-three:not(.hidden) .screen-player.royal-player-card.is-dead .screen-seat{
-  background-image:url("./royal-ballroom-assets/07_number_plate_silver.png")!important;
+  background-image:url("https://raw.githubusercontent.com/junglestar9/acho-werewolf-test/feature/room-creation-dual-host/crossborder-v1/royal-ballroom-assets/07_number_plate_silver.png")!important;
 }
 #screen.preset-three:not(.hidden) .screen-player.royal-player-card .screen-name{
   min-height:clamp(17px,1.7vw,25px)!important;padding:4px 12%!important;
-  background:url("./royal-ballroom-assets/09_nameplate_burgundy.png") center/100% 100% no-repeat!important;
+  background:url("https://raw.githubusercontent.com/junglestar9/acho-werewolf-test/feature/room-creation-dual-host/crossborder-v1/royal-ballroom-assets/09_nameplate_burgundy.png") center/100% 100% no-repeat!important;
 }
 #screen.preset-three:not(.hidden) .screen-player.royal-player-card .screen-alive{
   min-width:42%!important;min-height:clamp(13px,1.25vw,19px)!important;
   padding:2px 12%!important;
-  background:url("./royal-ballroom-assets/10_badge_alive_green.png") center/100% 100% no-repeat!important;
+  background:url("https://raw.githubusercontent.com/junglestar9/acho-werewolf-test/feature/room-creation-dual-host/crossborder-v1/royal-ballroom-assets/10_badge_alive_green.png") center/100% 100% no-repeat!important;
   color:#eaffd9!important;text-shadow:0 1px 3px #17401f!important;
 }
 #screen.preset-three:not(.hidden) .screen-player.royal-player-card.is-speaking .screen-alive{
-  background-image:url("./royal-ballroom-assets/11_badge_speaking_gold.png")!important;color:#fff1c8!important;
+  background-image:url("https://raw.githubusercontent.com/junglestar9/acho-werewolf-test/feature/room-creation-dual-host/crossborder-v1/royal-ballroom-assets/11_badge_speaking_gold.png")!important;color:#fff1c8!important;
 }
 #screen.preset-three:not(.hidden) .screen-player.royal-player-card.is-vote-target .screen-alive{
-  background-image:url("./royal-ballroom-assets/12_badge_voted_red.png")!important;color:#ffe5e5!important;
+  background-image:url("https://raw.githubusercontent.com/junglestar9/acho-werewolf-test/feature/room-creation-dual-host/crossborder-v1/royal-ballroom-assets/12_badge_voted_red.png")!important;color:#ffe5e5!important;
 }
 #screen.preset-three:not(.hidden) .screen-player.royal-player-card.is-dead .screen-alive{
-  background-image:url("./royal-ballroom-assets/13_badge_eliminated_silver.png")!important;color:#f2f2f2!important;
+  background-image:url("https://raw.githubusercontent.com/junglestar9/acho-werewolf-test/feature/room-creation-dual-host/crossborder-v1/royal-ballroom-assets/13_badge_eliminated_silver.png")!important;color:#f2f2f2!important;
 }
 #screen.preset-three:not(.hidden) .screen-player.royal-player-card.is-speaking{
   border:0!important;box-shadow:none!important;animation:wolfSpeakingPulse 1.8s ease-in-out infinite!important;
@@ -1539,7 +1539,7 @@ body:has(#screen.preset-three:not(.hidden)) main{
 /* Confine burgundy quilt texture to the inner opening of the Royal frame — preset three only */
 #screen.preset-three:not(.hidden) .screen-player.royal-player-card{
   background-color:transparent!important;
-  background-image:url("./royal-ballroom-assets/05_card_background_burgundy_inner.svg")!important;
+  background-image:url("https://raw.githubusercontent.com/junglestar9/acho-werewolf-test/feature/room-creation-dual-host/crossborder-v1/royal-ballroom-assets/05_card_background_burgundy_inner.svg")!important;
   background-size:100% 100%!important;
   background-position:center!important;
   background-repeat:no-repeat!important;
@@ -1576,7 +1576,7 @@ body:has(#screen.preset-three:not(.hidden)) main{
   display:flex!important;flex-direction:column!important;gap:4px!important;
   background:
    linear-gradient(180deg,rgba(32,7,18,.18),rgba(26,6,16,.10) 48%,rgba(17,5,12,.42)),
-   url("./royal-ballroom-background.jpg?v=clear-title-20261201") center center/cover no-repeat!important;
+   url("https://raw.githubusercontent.com/junglestar9/acho-werewolf-test/feature/room-creation-dual-host/crossborder-v1/royal-ballroom-background.jpg?v=clear-title-20261201") center center/cover no-repeat!important;
  }
  #screen.preset-three:not(.hidden) .screen-header{
   flex:0 0 6.5%!important;min-height:38px!important;height:auto!important;
@@ -1835,7 +1835,7 @@ body:has(#screen.preset-one:not(.hidden)) main{
 #screen.preset-one:not(.hidden){
  background:
   linear-gradient(180deg,rgba(32,7,18,.22),rgba(26,6,16,.12) 48%,rgba(17,5,12,.48)),
-  url("./royal-ballroom-background.jpg?v=clear-title-20261201") center center/cover no-repeat!important;
+  url("https://raw.githubusercontent.com/junglestar9/acho-werewolf-test/feature/room-creation-dual-host/crossborder-v1/royal-ballroom-background.jpg?v=clear-title-20261201") center center/cover no-repeat!important;
 }
 #screen.preset-one:not(.hidden)::before{
  border:4px double rgba(244,211,139,.94)!important;
@@ -2025,7 +2025,7 @@ body:has(#screen.preset-one:not(.hidden)) main{
  aspect-ratio:16/9!important;margin:0!important;box-sizing:border-box!important;
  background:
   linear-gradient(180deg,rgba(32,7,18,.22),rgba(26,6,16,.12) 48%,rgba(17,5,12,.48)),
-  url("./royal-ballroom-background.jpg?v=clear-title-20261201") center center/cover no-repeat!important;
+  url("https://raw.githubusercontent.com/junglestar9/acho-werewolf-test/feature/room-creation-dual-host/crossborder-v1/royal-ballroom-background.jpg?v=clear-title-20261201") center center/cover no-repeat!important;
 }
 #screen.preset-one:not(.hidden)::before{
  border:4px double rgba(244,211,139,.94)!important;
@@ -2053,61 +2053,61 @@ body:has(#screen.preset-one:not(.hidden)) main{
 /* Royal Ball player-card asset integration — preset three only */
 #screen.preset-one:not(.hidden) .screen-player.royal-player-card{
   border:0!important;border-radius:0!important;
-  background-image:url("./royal-ballroom-assets/05_card_background_burgundy.png")!important;
+  background-image:url("https://raw.githubusercontent.com/junglestar9/acho-werewolf-test/feature/room-creation-dual-host/crossborder-v1/royal-ballroom-assets/05_card_background_burgundy.png")!important;
   background-size:100% 100%!important;background-position:center!important;background-repeat:no-repeat!important;
   box-shadow:none!important;overflow:visible!important;
 }
 #screen.preset-one:not(.hidden) .screen-player.royal-player-card::before{
   content:""!important;position:absolute!important;inset:-3px!important;z-index:0!important;
   border:0!important;border-radius:0!important;box-shadow:none!important;
-  background-image:url("./royal-ballroom-assets/01_frame_alive_gold.png")!important;
+  background-image:url("https://raw.githubusercontent.com/junglestar9/acho-werewolf-test/feature/room-creation-dual-host/crossborder-v1/royal-ballroom-assets/01_frame_alive_gold.png")!important;
   background-size:100% 100%!important;background-position:center!important;background-repeat:no-repeat!important;
   pointer-events:none!important;
 }
 #screen.preset-one:not(.hidden) .screen-player.royal-player-card.is-speaking::before{
-  background-image:url("./royal-ballroom-assets/02_frame_speaking_gold_glow.png")!important;
+  background-image:url("https://raw.githubusercontent.com/junglestar9/acho-werewolf-test/feature/room-creation-dual-host/crossborder-v1/royal-ballroom-assets/02_frame_speaking_gold_glow.png")!important;
 }
 #screen.preset-one:not(.hidden) .screen-player.royal-player-card.is-vote-target:not(.is-speaking)::before{
-  background-image:url("./royal-ballroom-assets/03_frame_voted_red_glow.png")!important;
+  background-image:url("https://raw.githubusercontent.com/junglestar9/acho-werewolf-test/feature/room-creation-dual-host/crossborder-v1/royal-ballroom-assets/03_frame_voted_red_glow.png")!important;
 }
 #screen.preset-one:not(.hidden) .screen-player.royal-player-card.is-dead::before{
-  background-image:url("./royal-ballroom-assets/04_frame_eliminated_silver.png")!important;
+  background-image:url("https://raw.githubusercontent.com/junglestar9/acho-werewolf-test/feature/room-creation-dual-host/crossborder-v1/royal-ballroom-assets/04_frame_eliminated_silver.png")!important;
 }
 #screen.preset-one:not(.hidden) .screen-player.royal-player-card::after{
   content:""!important;position:absolute!important;z-index:2!important;
   left:50%!important;bottom:-3px!important;top:auto!important;transform:translateX(-50%)!important;
   width:38%!important;height:13%!important;
-  background:url("./royal-ballroom-assets/14_bottom_crest.png") center/contain no-repeat!important;
+  background:url("https://raw.githubusercontent.com/junglestar9/acho-werewolf-test/feature/room-creation-dual-host/crossborder-v1/royal-ballroom-assets/14_bottom_crest.png") center/contain no-repeat!important;
   color:transparent!important;text-shadow:none!important;pointer-events:none!important;
 }
 #screen.preset-one:not(.hidden) .screen-player.royal-player-card .screen-seat{
   width:clamp(34px,3.5vw,52px)!important;height:clamp(28px,2.7vw,40px)!important;font-size:clamp(12px,1.25vw,18px)!important;
   aspect-ratio:auto!important;border:0!important;border-radius:0!important;
-  background:url("./royal-ballroom-assets/06_number_plate_gold.png") center/100% 100% no-repeat!important;
+  background:url("https://raw.githubusercontent.com/junglestar9/acho-werewolf-test/feature/room-creation-dual-host/crossborder-v1/royal-ballroom-assets/06_number_plate_gold.png") center/100% 100% no-repeat!important;
   color:#fff2c9!important;text-shadow:0 1px 3px #4b1a0c!important;
   box-shadow:none!important;
 }
 #screen.preset-one:not(.hidden) .screen-player.royal-player-card.is-dead .screen-seat{
-  background-image:url("./royal-ballroom-assets/07_number_plate_silver.png")!important;
+  background-image:url("https://raw.githubusercontent.com/junglestar9/acho-werewolf-test/feature/room-creation-dual-host/crossborder-v1/royal-ballroom-assets/07_number_plate_silver.png")!important;
 }
 #screen.preset-one:not(.hidden) .screen-player.royal-player-card .screen-name{
   min-height:clamp(17px,1.7vw,25px)!important;padding:4px 12%!important;
-  background:url("./royal-ballroom-assets/09_nameplate_burgundy.png") center/100% 100% no-repeat!important;
+  background:url("https://raw.githubusercontent.com/junglestar9/acho-werewolf-test/feature/room-creation-dual-host/crossborder-v1/royal-ballroom-assets/09_nameplate_burgundy.png") center/100% 100% no-repeat!important;
 }
 #screen.preset-one:not(.hidden) .screen-player.royal-player-card .screen-alive{
   min-width:42%!important;min-height:clamp(13px,1.25vw,19px)!important;
   padding:2px 12%!important;
-  background:url("./royal-ballroom-assets/10_badge_alive_green.png") center/100% 100% no-repeat!important;
+  background:url("https://raw.githubusercontent.com/junglestar9/acho-werewolf-test/feature/room-creation-dual-host/crossborder-v1/royal-ballroom-assets/10_badge_alive_green.png") center/100% 100% no-repeat!important;
   color:#eaffd9!important;text-shadow:0 1px 3px #17401f!important;
 }
 #screen.preset-one:not(.hidden) .screen-player.royal-player-card.is-speaking .screen-alive{
-  background-image:url("./royal-ballroom-assets/11_badge_speaking_gold.png")!important;color:#fff1c8!important;
+  background-image:url("https://raw.githubusercontent.com/junglestar9/acho-werewolf-test/feature/room-creation-dual-host/crossborder-v1/royal-ballroom-assets/11_badge_speaking_gold.png")!important;color:#fff1c8!important;
 }
 #screen.preset-one:not(.hidden) .screen-player.royal-player-card.is-vote-target .screen-alive{
-  background-image:url("./royal-ballroom-assets/12_badge_voted_red.png")!important;color:#ffe5e5!important;
+  background-image:url("https://raw.githubusercontent.com/junglestar9/acho-werewolf-test/feature/room-creation-dual-host/crossborder-v1/royal-ballroom-assets/12_badge_voted_red.png")!important;color:#ffe5e5!important;
 }
 #screen.preset-one:not(.hidden) .screen-player.royal-player-card.is-dead .screen-alive{
-  background-image:url("./royal-ballroom-assets/13_badge_eliminated_silver.png")!important;color:#f2f2f2!important;
+  background-image:url("https://raw.githubusercontent.com/junglestar9/acho-werewolf-test/feature/room-creation-dual-host/crossborder-v1/royal-ballroom-assets/13_badge_eliminated_silver.png")!important;color:#f2f2f2!important;
 }
 #screen.preset-one:not(.hidden) .screen-player.royal-player-card.is-speaking{
   border:0!important;box-shadow:none!important;animation:wolfSpeakingPulse 1.8s ease-in-out infinite!important;
@@ -2321,7 +2321,7 @@ body:has(#screen.preset-one:not(.hidden)) main{
 /* Confine burgundy quilt texture to the inner opening of the Royal frame — preset three only */
 #screen.preset-one:not(.hidden) .screen-player.royal-player-card{
   background-color:transparent!important;
-  background-image:url("./royal-ballroom-assets/05_card_background_burgundy_inner.svg")!important;
+  background-image:url("https://raw.githubusercontent.com/junglestar9/acho-werewolf-test/feature/room-creation-dual-host/crossborder-v1/royal-ballroom-assets/05_card_background_burgundy_inner.svg")!important;
   background-size:100% 100%!important;
   background-position:center!important;
   background-repeat:no-repeat!important;
@@ -2358,7 +2358,7 @@ body:has(#screen.preset-one:not(.hidden)) main{
   display:flex!important;flex-direction:column!important;gap:4px!important;
   background:
    linear-gradient(180deg,rgba(32,7,18,.18),rgba(26,6,16,.10) 48%,rgba(17,5,12,.42)),
-   url("./royal-ballroom-background.jpg?v=clear-title-20261201") center center/cover no-repeat!important;
+   url("https://raw.githubusercontent.com/junglestar9/acho-werewolf-test/feature/room-creation-dual-host/crossborder-v1/royal-ballroom-background.jpg?v=clear-title-20261201") center center/cover no-repeat!important;
  }
  #screen.preset-one:not(.hidden) .screen-header{
   flex:0 0 6.5%!important;min-height:38px!important;height:auto!important;
@@ -2659,20 +2659,20 @@ body:has(#screen.preset-one:not(.hidden)) main{
 #screen.preset-one:not(.hidden){
  background:
   linear-gradient(180deg,rgba(32,7,18,.08),rgba(26,6,16,.04) 48%,rgba(17,5,12,.18)),
-  url("./assets/first-preset-night-q78.webp") center center/cover no-repeat!important;
+  url("https://raw.githubusercontent.com/junglestar9/acho-werewolf-test/feature/room-creation-dual-host/crossborder-v1/assets/first-preset-night-q78.webp") center center/cover no-repeat!important;
 }
 #screen.preset-one.stage-lobby:not(.hidden),
 #screen.preset-one.stage-dawn:not(.hidden),
 #screen.preset-one.stage-vote:not(.hidden){
  background:
   linear-gradient(180deg,rgba(32,7,18,.03),rgba(26,6,16,.02) 48%,rgba(17,5,12,.10)),
-  url("./royal-ballroom-day.webp") center center/cover no-repeat!important;
+  url("https://raw.githubusercontent.com/junglestar9/acho-werewolf-test/feature/room-creation-dual-host/crossborder-v1/royal-ballroom-day.webp") center center/cover no-repeat!important;
 }
 #screen.preset-one.stage-night:not(.hidden),
 #screen.preset-one.stage-victory:not(.hidden){
  background:
   linear-gradient(180deg,rgba(32,7,18,.08),rgba(26,6,16,.04) 48%,rgba(17,5,12,.18)),
-  url("./assets/first-preset-night-q78.webp") center center/cover no-repeat!important;
+  url("https://raw.githubusercontent.com/junglestar9/acho-werewolf-test/feature/room-creation-dual-host/crossborder-v1/assets/first-preset-night-q78.webp") center center/cover no-repeat!important;
 }
 
 
@@ -2681,8 +2681,8 @@ body:has(#screen.preset-one:not(.hidden)) main{
 #screen.preset-one:not(.hidden){background:transparent!important}
 #screen.preset-one .first-preset-bg{position:absolute!important;inset:0!important;z-index:-1!important;overflow:hidden!important;pointer-events:none!important}
 #screen.preset-one .first-preset-bg-layer{position:absolute!important;inset:0!important;background-position:center!important;background-size:cover!important;background-repeat:no-repeat!important;opacity:0!important;transition:opacity 2.2s ease-in-out!important}
-#screen.preset-one .first-preset-bg-day{background-image:linear-gradient(180deg,rgba(32,7,18,.03),rgba(26,6,16,.02) 48%,rgba(17,5,12,.10)),url('./royal-ballroom-day.webp')!important;opacity:1!important}
-#screen.preset-one .first-preset-bg-night{background-image:linear-gradient(180deg,rgba(32,7,18,.08),rgba(26,6,16,.04) 48%,rgba(17,5,12,.18)),url('./assets/first-preset-night-q78.webp')!important}
+#screen.preset-one .first-preset-bg-day{background-image:linear-gradient(180deg,rgba(32,7,18,.03),rgba(26,6,16,.02) 48%,rgba(17,5,12,.10)),url('https://raw.githubusercontent.com/junglestar9/acho-werewolf-test/feature/room-creation-dual-host/crossborder-v1/royal-ballroom-day.webp')!important;opacity:1!important}
+#screen.preset-one .first-preset-bg-night{background-image:linear-gradient(180deg,rgba(32,7,18,.08),rgba(26,6,16,.04) 48%,rgba(17,5,12,.18)),url('https://raw.githubusercontent.com/junglestar9/acho-werewolf-test/feature/room-creation-dual-host/crossborder-v1/assets/first-preset-night-q78.webp')!important}
 #screen.preset-one.stage-night .first-preset-bg-day,#screen.preset-one.stage-victory .first-preset-bg-day{opacity:0!important}
 #screen.preset-one.stage-night .first-preset-bg-night,#screen.preset-one.stage-victory .first-preset-bg-night{opacity:1!important}
 @media(prefers-reduced-motion:reduce){#screen.preset-one .first-preset-bg-layer{transition:none!important}}
@@ -2872,11 +2872,11 @@ body:has(#screen.preset-one:not(.hidden)) main{
 }
 #screen.preset-one:not(.hidden) #sceneMessage::before{
  inset:-34% -19%;
- background-image:url("./assets/royal-dynamic-announcement-frame.webp");
+ background-image:url("https://raw.githubusercontent.com/junglestar9/acho-werewolf-test/feature/room-creation-dual-host/crossborder-v1/assets/royal-dynamic-announcement-frame.webp");
 }
 #screen.preset-one:not(.hidden) #sceneMessage::after{
  inset:7% 13%;
- background-image:url("./assets/royal-red-velvet-panel.png");
+ background-image:url("https://raw.githubusercontent.com/junglestar9/acho-werewolf-test/feature/room-creation-dual-host/crossborder-v1/assets/royal-red-velvet-panel.png");
 }
 @media(max-width:760px){
  #screen.preset-one:not(.hidden) #sceneMessage::before{inset:-25% -12%}
@@ -3051,7 +3051,7 @@ function royalProjectionSilhouette(){
 }
 function royalAvatarAsset(gender){
  const safeGender=['neutral','male','female'].includes(gender)?gender:'neutral';
- return './royal-ball-avatars/avatar-'+safeGender+'-goldglow.webp';
+ return 'https://raw.githubusercontent.com/junglestar9/acho-werewolf-test/feature/room-creation-dual-host/crossborder-v1/royal-ball-avatars/avatar-'+safeGender+'-goldglow.webp';
 }
 async function royalAvatarData(gender){
  const response=await fetch(royalAvatarAsset(gender),{cache:'no-store'});
