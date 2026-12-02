@@ -40,7 +40,6 @@ Deno.serve(async req=>{
   if(action==="create_room"){
    const requestedCode=String(b.roomCode||"").trim().toUpperCase();
    if(!/^[A-Z0-9]{4,12}$/.test(requestedCode))return out({error:"invalid_room_code"},400);
-   const specialCardsEnabled=b.specialCardsEnabled===true;
    const {data:existingRoom,error:existingRoomError}=await db.from("ww_rooms").select("id").eq("room_code",requestedCode).maybeSingle();
    if(existingRoomError)throw existingRoomError;
    if(existingRoom)return out({error:"room_code_taken"},409);
@@ -50,6 +49,7 @@ Deno.serve(async req=>{
    const {data:creation,error:creationError}=await db.from("acho_room_creation_codes").select("id,status,special_cards_enabled").eq("code_hash",creationHash).maybeSingle();
    if(creationError)throw creationError;
    if(!creation||creation.status!=="active")return out({error:"invalid_or_disabled_creation_credential"},403);
+   const specialCardsEnabled=creation.special_cards_enabled===true;
    const {data:usedCode,error:useError}=await db.from("acho_room_creation_codes").update({use_count:(Number((await db.from("acho_room_creation_codes").select("use_count").eq("id",creation.id).single()).data?.use_count)||0)+1,last_used_at:new Date().toISOString()}).eq("id",creation.id).eq("status","active").select("id").maybeSingle();
    if(useError)throw useError;if(!usedCode)return out({error:"creation_credential_disabled"},403);
    const max=Math.max(4,Math.min(20,Number(b.maxPlayers)||12)),hostToken=token(),hostSessionToken=token(),deviceId=token(16);
