@@ -1,0 +1,75 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 900">
+<defs>
+ <linearGradient id="bg" x2="0" y2="1"><stop stop-color="#07142f"/><stop offset=".52" stop-color="#0b1c3d"/><stop offset="1" stop-color="#030a1b"/></linearGradient>
+ <linearGradient id="gold" x2="0" y2="1"><stop stop-color="#fff0b5"/><stop offset=".3" stop-color="#d9a84f"/><stop offset=".58" stop-color="#8f5b28"/><stop offset="1" stop-color="#f4d88d"/></linearGradient>
+ <linearGradient id="velvet" x2="0" y2="1"><stop stop-color="#713d59"/><stop offset=".5" stop-color="#3a203e"/><stop offset="1" stop-color="#171a32"/></linearGradient>
+ <radialGradient id="moon"><stop stop-color="#fffce9"/><stop offset=".55" stop-color="#dce8ff"/><stop offset="1" stop-color="#91a9dc"/></radialGradient>
+ <radialGradient id="table"><stop stop-color="#122b53"/><stop offset=".72" stop-color="#071630"/><stop offset="1" stop-color="#030b1c"/></radialGradient>
+ <filter id="glow"><feGaussianBlur stdDeviation="9" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+ <filter id="shadow"><feGaussianBlur stdDeviation="14"/></filter>
+</defs>
+<rect width="1600" height="900" fill="url(#bg)"/>
+<!-- polished ballroom floor -->
+<path d="M0 520H1600V900H0Z" fill="#07142b"/>
+<path d="M0 620L800 510 1600 620M0 780L800 590 1600 780" fill="none" stroke="#b88945" stroke-opacity=".2" stroke-width="3"/>
+<!-- gothic arches and columns -->
+<g fill="none" stroke="#182d50" stroke-width="28">
+ <path d="M70 580V210Q70 65 215 65Q360 65 360 210V580M390 580V190Q390 40 540 40Q690 40 690 190V580M910 580V190Q910 40 1060 40Q1210 40 1210 190V580M1240 580V210Q1240 65 1385 65Q1530 65 1530 210V580"/>
+</g>
+<g fill="none" stroke="#bd9457" stroke-opacity=".65" stroke-width="5">
+ <path d="M70 580V210Q70 65 215 65Q360 65 360 210V580M390 580V190Q390 40 540 40Q690 40 690 190V580M910 580V190Q910 40 1060 40Q1210 40 1210 190V580M1240 580V210Q1240 65 1385 65Q1530 65 1530 210V580"/>
+ <path d="M90 580V220Q90 90 215 90Q340 90 340 220V580M410 580V200Q410 65 540 65Q670 65 670 200V580M930 580V200Q930 65 1060 65Q1190 65 1190 200V580M1260 580V220Q1260 90 1385 90Q1510 90 1510 220V580"/>
+</g>
+<!-- windows -->
+<g>
+ <path d="M430 560V195Q430 95 530 95Q630 95 630 195V560Z" fill="#0b2a55" stroke="#d5ae69" stroke-width="5"/>
+ <path d="M970 560V195Q970 95 1070 95Q1170 95 1170 195V560Z" fill="#0b2a55" stroke="#d5ae69" stroke-width="5"/>
+ <path d="M800 545V105Q800 25 900 25Q1000 25 1000 105V545Z" fill="#102f5e" stroke="#e1bd78" stroke-width="6"/>
+ <circle cx="900" cy="180" r="100" fill="url(#moon)" filter="url(#glow)"/>
+ <path d="M800 360L845 315 872 340 900 285 927 340 953 315 1000 360V545H800Z" fill="#101e3d"/>
+ <path d="M815 410L845 355 865 385 900 330 930 385 952 355 985 410V545H815Z" fill="#08152d"/>
+ <g fill="#e9b65e" opacity=".85"><rect x="854" y="350" width="7" height="13"/><rect x="883" y="377" width="7" height="13"/><rect x="923" y="363" width="7" height="13"/><rect x="954" y="395" width="7" height="13"/></g>
+ <path d="M530 95V560M430 310H630M1070 95V560M970 310H1170M900 25V545M800 310H1000" stroke="#cba968" stroke-width="4" fill="none"/>
+</g>
+<!-- distant city and pine silhouettes -->
+<g fill="#07132a" opacity=".95"><path d="M0 500L55 430 90 470 145 390 190 470 250 420 305 500V590H0ZM1290 520L1340 435 1375 485 1430 390 1470 470 1530 420 1600 500V600H1290Z"/><path d="M720 520L745 430 770 520M680 520L700 455 720 520M1080 520L1100 440 1125 520"/></g>
+<!-- velvet banners -->
+<g>
+ <path d="M285 65H390L380 300 338 340 296 300Z" fill="#281c3c" stroke="url(#gold)" stroke-width="5"/>
+ <path d="M1210 65H1315L1304 300 1262 340 1220 300Z" fill="#281c3c" stroke="url(#gold)" stroke-width="5"/>
+ <g fill="none" stroke="#d7b36e" stroke-width="4"><path d="M338 110Q390 190 338 270Q286 190 338 110Z"/><path d="M1262 110Q1314 190 1262 270Q1210 190 1262 110Z"/></g>
+ <g fill="#e5c27b" font-size="58" text-anchor="middle">♜<text x="1262" y="220">♜</text></g>
+</g>
+<!-- curtains -->
+<path d="M0 0H120Q70 100 140 230L95 420Q40 330 0 350ZM1600 0H1480Q1530 100 1460 230L1505 420Q1560 330 1600 350Z" fill="#29182f" stroke="#9e6e45" stroke-width="6"/>
+<path d="M0 0Q95 130 30 340M1600 0Q1505 130 1570 340" fill="none" stroke="#c08c56" stroke-width="8"/>
+<!-- chandeliers -->
+<g stroke="url(#gold)" fill="none" stroke-width="5"><path d="M300 0V65M1300 0V65M800 0V45"/><path d="M260 65H340M1260 65H1340M760 45H840"/><path d="M275 65L260 110 300 125 340 110 325 65M1275 65L1260 110 1300 125 1340 110 1325 65M775 45L760 90 800 108 840 90 825 45"/></g>
+<g fill="#ffd88a" filter="url(#glow)"><circle cx="260" cy="112" r="9"/><circle cx="300" cy="126" r="9"/><circle cx="340" cy="112" r="9"/><circle cx="1260" cy="112" r="9"/><circle cx="1300" cy="126" r="9"/><circle cx="1340" cy="112" r="9"/><circle cx="800" cy="108" r="10"/></g>
+<!-- tall side candelabras -->
+<g stroke="url(#gold)" stroke-width="7" fill="none"><path d="M190 490V365M150 400H230M165 380L190 350 215 380M1410 490V365M1370 400H1450M1385 380L1410 350 1435 380"/></g>
+<g fill="#ffd98a" filter="url(#glow)"><path d="M180 350Q165 325 180 302Q195 325 180 350M220 380Q205 355 220 332Q235 355 220 380M1400 350Q1385 325 1400 302Q1415 325 1400 350M1440 380Q1425 355 1440 332Q1455 355 1440 380"/></g>
+<!-- table shadow and carved pedestal -->
+<ellipse cx="800" cy="670" rx="660" ry="165" fill="#000" opacity=".55" filter="url(#shadow)"/>
+<path d="M220 520Q800 720 1380 520L1325 740Q800 875 275 740Z" fill="#101d3b" stroke="url(#gold)" stroke-width="10"/>
+<path d="M260 555Q800 735 1340 555L1300 710Q800 825 300 710Z" fill="#0b1730" stroke="#95652f" stroke-width="7"/>
+<g fill="none" stroke="#d4a34f" stroke-width="5" opacity=".9"><path d="M300 610Q800 780 1300 610M320 675Q800 820 1280 675"/><path d="M420 650l-25 35 42-8 18 32 18-32 42 8-25-35M1120 650l-25 35 42-8 18 32 18-32 42 8-25-35"/></g>
+<!-- table surface -->
+<ellipse cx="800" cy="515" rx="650" ry="245" fill="url(#table)" stroke="url(#gold)" stroke-width="20"/>
+<ellipse cx="800" cy="515" rx="610" ry="215" fill="none" stroke="#d9ad5d" stroke-width="6"/>
+<ellipse cx="800" cy="515" rx="570" ry="184" fill="none" stroke="#8f642f" stroke-width="3"/>
+<ellipse cx="800" cy="515" rx="530" ry="158" fill="none" stroke="#dcb96f" stroke-width="2" opacity=".7"/>
+<g fill="none" stroke="#d4a34f" stroke-width="4" opacity=".9">
+ <path d="M800 280l22 30-22 25-22-25Z M800 690l22-30-22-25-22 25Z"/>
+ <path d="M185 515l32-18 25 18-25 18Z M1385 515l-32-18-25 18 25 18Z"/>
+ <path d="M330 390l40 18-18 28-40-18ZM1270 390l-40 18 18 28 40-18Z"/>
+</g>
+<!-- candles on table -->
+<g stroke="#d8b36d" stroke-width="5" fill="#f4dfb1"><path d="M380 360V315H405V360ZM430 385V340H452V385ZM1150 385V340H1172V385ZM1195 360V315H1220V360Z"/></g>
+<g fill="#ffe4a1" filter="url(#glow)"><path d="M392 315Q378 294 392 274Q406 294 392 315M441 340Q427 319 441 299Q455 319 441 340M1161 340Q1147 319 1161 299Q1175 319 1161 340M1207 315Q1193 294 1207 274Q1221 294 1207 315"/></g>
+<!-- foreground lantern and books -->
+<g><path d="M1430 640H1530L1515 820H1445Z" fill="#161d32" stroke="url(#gold)" stroke-width="8"/><path d="M1450 670H1510V790H1450Z" fill="#f5c36b" opacity=".24"/><path d="M1440 640L1480 605 1520 640M1440 820H1520" fill="none" stroke="url(#gold)" stroke-width="8"/><path d="M1480 680Q1455 725 1480 770Q1505 725 1480 680Z" fill="#ffcf72" filter="url(#glow)"/></g>
+<g><path d="M20 790L260 760 300 820 40 850Z" fill="#321e35" stroke="#c18a4c" stroke-width="5"/><path d="M25 750L245 725 275 770 45 800Z" fill="#0b1c39" stroke="#d1a35e" stroke-width="5"/><path d="M35 710L210 690 245 730 50 755Z" fill="#472b3c" stroke="#d1a35e" stroke-width="5"/></g>
+<!-- ornamental floor medallion -->
+<g fill="none" stroke="#b88b4c" stroke-width="4" opacity=".45"><ellipse cx="800" cy="855" rx="430" ry="35"/><path d="M800 820l20 30-20 30-20-30Z"/></g>
+</svg>
