@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 2172 490">
+<defs>
+ <linearGradient id="gold" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#fff4c4"/><stop offset=".22" stop-color="#d99b38"/><stop offset=".48" stop-color="#fff0a4"/><stop offset=".72" stop-color="#9d5b18"/><stop offset="1" stop-color="#f8d77c"/></linearGradient>
+ <linearGradient id="ruby" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#ffb2a0"/><stop offset=".3" stop-color="#d51d35"/><stop offset="1" stop-color="#5b061c"/></linearGradient>
+ <filter id="shadow" x="-30%" y="-50%" width="160%" height="200%"><feGaussianBlur stdDeviation="8"/></filter>
+</defs>
+<g opacity=".55" filter="url(#shadow)" fill="#000"><path d="M180 104 Q1086 -18 1992 104 L2080 245 1992 386 Q1086 508 180 386 L92 245Z"/></g>
+<path d="M180 105 Q1086 0 1992 105 L2082 245 1992 385 Q1086 490 180 385 L90 245Z" fill="none" stroke="url(#gold)" stroke-width="17"/>
+<path d="M205 125 Q1086 28 1967 125 L2045 245 1967 365 Q1086 462 205 365 L127 245Z" fill="none" stroke="#6d3b13" stroke-width="7"/>
+<path d="M222 137 Q1086 45 1950 137 L2022 245 1950 353 Q1086 445 222 353 L150 245Z" fill="none" stroke="url(#gold)" stroke-width="4"/>
+<g fill="none" stroke="url(#gold)" stroke-width="9" stroke-linecap="round">
+ <path d="M105 245 C42 198 67 130 139 146 C182 156 174 203 139 206 C108 209 102 177 124 170"/>
+ <path d="M2067 245 C2130 198 2105 130 2033 146 C1990 156 1998 203 2033 206 C2064 209 2070 177 2048 170"/>
+ <path d="M280 112 Q330 42 395 90 Q438 122 475 79 M1892 112 Q1842 42 1777 90 Q1734 122 1697 79"/>
+ <path d="M280 378 Q330 448 395 400 Q438 368 475 411 M1892 378 Q1842 448 1777 400 Q1734 368 1697 411"/>
+ <path d="M560 70 Q600 18 650 62 Q686 94 720 56 M1612 70 Q1572 18 1522 62 Q1486 94 1452 56"/>
+</g>
+<g fill="url(#gold)" stroke="#6e3b12" stroke-width="5">
+ <path d="M1086 4 L1120 45 1170 35 1147 82 1086 98 1025 82 1002 35 1052 45Z"/>
+ <path d="M1086 392 L1110 422 1147 414 1130 451 1086 468 1042 451 1025 414 1062 422Z"/>
+ <path d="M89 245 l42 -28 0 56Z"/><path d="M2083 245 l-42 -28 0 56Z"/>
+</g>
+<g fill="url(#ruby)" stroke="url(#gold)" stroke-width="8">
+ <path d="M1086 54 L1123 79 1110 126 1086 145 1062 126 1049 79Z"/>
+ <path d="M1086 400 L1105 414 1098 441 1086 451 1074 441 1067 414Z"/>
+</g>
+<g fill="url(#gold)">
+ <circle cx="250" cy="245" r="12"/><circle cx="1922" cy="245" r="12"/>
+ <circle cx="475" cy="100" r="9"/><circle cx="1697" cy="100" r="9"/>
+ <circle cx="475" cy="390" r="9"/><circle cx="1697" cy="390" r="9"/>
+</g>
+</svg>
