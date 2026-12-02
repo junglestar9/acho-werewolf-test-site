@@ -47,7 +47,7 @@ Deno.serve(async req=>{
    const creationCode=String(b.creationCode||"").trim().toUpperCase();
    if(!/^[A-F0-9]{16}$/.test(creationCode))return out({error:"creation_credential_required"},403);
    const creationHash=await hash(creationCode);
-   const {data:creation,error:creationError}=await db.from("acho_room_creation_codes").select("id,status").eq("code_hash",creationHash).maybeSingle();
+   const {data:creation,error:creationError}=await db.from("acho_room_creation_codes").select("id,status,special_cards_enabled").eq("code_hash",creationHash).maybeSingle();
    if(creationError)throw creationError;
    if(!creation||creation.status!=="active")return out({error:"invalid_or_disabled_creation_credential"},403);
    const {data:usedCode,error:useError}=await db.from("acho_room_creation_codes").update({use_count:(Number((await db.from("acho_room_creation_codes").select("use_count").eq("id",creation.id).single()).data?.use_count)||0)+1,last_used_at:new Date().toISOString()}).eq("id",creation.id).eq("status","active").select("id").maybeSingle();
