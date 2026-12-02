@@ -1,0 +1,55 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#10131c">
+<title>Acho 狼人杀｜跨境连接测试</title>
+<style>
+:root{color-scheme:dark;--bg:#10131c;--panel:#1b2130;--line:#30394c;--gold:#e8c77b;--muted:#aab3c5;--green:#79d6a2}
+*{box-sizing:border-box}body{margin:0;background:radial-gradient(ellipse at top,#273047 0,#10131c 58%);color:#f4f5f8;font:16px system-ui,-apple-system,"Segoe UI",sans-serif;min-height:100vh;padding:24px}
+main{max-width:760px;margin:0 auto}.brand{color:var(--gold);letter-spacing:.16em;font-size:12px;font-weight:800}.hero{margin:12px 0 22px}h1{font-size:clamp(26px,6vw,38px);margin:6px 0}p{color:var(--muted);line-height:1.65}.panel{background:#1b2130;border:1px solid var(--line);border-radius:20px;padding:20px;margin:14px 0;box-shadow:0 12px 40px #0003}
+.modes{display:grid;grid-template-columns:repeat(3,1fr);gap:10px}.mode{background:#252e40;border:1px solid var(--line);border-radius:14px;padding:14px 8px;text-align:center;cursor:pointer;color:#fff}.mode.active{border-color:var(--gold);background:#3a3440}.mode b{display:block;margin-top:7px}
+.field{display:flex;gap:10px;flex-wrap:wrap;margin:12px 0}input{min-width:0;flex:1;background:#111724;border:1px solid #414b60;color:white;border-radius:12px;padding:14px;font-size:16px}button{background:var(--gold);color:#171717;border:0;border-radius:12px;padding:13px 18px;font-weight:800;font-size:15px;cursor:pointer}button.secondary{background:#30394c;color:white;border:1px solid #4a566d}button:disabled{opacity:.45;cursor:not-allowed}
+.status{display:flex;align-items:center;gap:9px;color:var(--muted);font-size:14px}.dot{width:9px;height:9px;border-radius:50%;background:#8791a3}.dot.ok{background:var(--green);box-shadow:0 0 12px #79d6a2}.room{font-size:34px;letter-spacing:.18em;color:var(--gold);font-weight:900}.log{background:#101724;border:1px solid var(--line);border-radius:12px;padding:12px;min-height:100px;max-height:260px;overflow:auto;font-size:13px;line-height:1.7;color:#d7deea}.log div{border-bottom:1px solid #273043;padding:4px 0}.hidden{display:none!important}.note{font-size:12px;color:#8994a8}.tag{display:inline-block;border:1px solid #46536b;border-radius:20px;padding:4px 9px;font-size:12px;color:#cbd4e4;margin-right:5px}
+</style>
+</head>
+<body><main>
+<div class="brand">ACHO · NETWORK LAB</div>
+<div class="hero"><h1>狼人杀跨境连接测试</h1><p>测试中国大陆与马来西亚的主持端、投屏端、玩家端是否能通过同一个房间实时互通。本页面只测试连接，不运行正式狼人杀。</p><span class="tag">中国大陆</span><span class="tag">马来西亚</span><span class="tag">无需安装</span></div>
+<section class="panel">
+<div class="status"><span id="dot" class="dot"></span><span id="status">尚未连接</span></div>
+<p style="margin:12px 0 8px">选择测试端</p>
+<div class="modes">
+<button class="mode active" data-mode="host" type="button">🎙️<b>主持端</b></button>
+<button class="mode" data-mode="screen" type="button">🖥️<b>投屏端</b></button>
+<button class="mode" data-mode="player" type="button">🐺<b>玩家端</b></button>
+</div>
+<div id="hostBox"><p>创建一个测试房间，其他设备使用相同房间码加入。</p><button id="create">创建测试房间</button><div id="hostRoom" class="hidden"><p>测试房间码</p><div id="roomCode" class="room"></div><button id="copy" class="secondary">复制房间码</button><button id="ping" style="margin-left:6px">发送测试消息</button></div></div>
+<div id="joinBox" class="hidden"><p id="joinDesc">输入主持人提供的房间码。</p><div class="field"><input id="roomInput" maxlength="6" placeholder="6 位房间码" autocomplete="off"><input id="nameInput" maxlength="20" placeholder="你的名字"></div><button id="join">加入测试房间</button></div>
+<div id="connectedBox" class="hidden"><p><span class="tag" id="roleTag"></span><span class="tag" id="joinedRoom"></span></p><div class="field"><button id="send" class="secondary">发送我的测试消息</button><button id="leave" class="secondary">断开连接</button></div></div>
+</section>
+<section class="panel"><b>实时事件记录</b><p class="note">其他设备加入或发送消息时，这里应即时出现记录。</p><div id="log" class="log"><div>等待连接……</div></div></section>
+<section class="panel"><b>测试说明</b><p class="note">先由一个地区创建房间，另一个地区输入房间码加入；再反向测试。请分别测试主持端、投屏端和玩家端。记录地区、网络运营商、设备及失败时间。请勿输入真实密码或敏感资料。</p></section>
+</main>
+<script src="./supabase.min.js"></script>
+<script>
+const { createClient } = window.supabase;
+const SUPABASE_URL = "https://jpbznjuurickjydzdepg.supabase.co";
+const SUPABASE_KEY = "sb_publishable_-92We97GqZcwGERevn068Q_15ArbTwc";
+const client = createClient(SUPABASE_URL, SUPABASE_KEY, {realtime:{params:{eventsPerSecond:10}}});
+let mode="host", channel=null, room="", nickname="";
+const $=id=>document.getElementById(id);
+function log(s){const d=document.createElement("div");d.textContent=new Date().toLocaleTimeString()+" · "+s;$("log").prepend(d)}
+function status(s,ok=false){$("status").textContent=s;$("dot").className="dot"+(ok?" ok":"")}
+function setMode(m){if(channel){log("请先断开当前房间再切换端口");return}mode=m;document.querySelectorAll(".mode").forEach(b=>b.classList.toggle("active",b.dataset.mode===m));$("hostBox").classList.toggle("hidden",m!=="host");$("joinBox").classList.toggle("hidden",m==="host");$("joinDesc").textContent=m==="screen"?"投屏端输入主持人提供的房间码。":"玩家端输入房间码和测试名字。"}
+document.querySelectorAll(".mode").forEach(b=>b.addEventListener("click",()=>setMode(b.dataset.mode)));
+function listen(ch){ch.on("broadcast",{event:"test-event"},({payload})=>{if(!payload)return;const who=payload.name||"系统";if(payload.kind==="join")log("👤 "+who+" 加入了房间（"+payload.role+"）");else if(payload.kind==="ping")log("📡 收到来自 "+who+" 的实时消息："+payload.message);});}
+async function connect(code,role,name){room=code;nickname=name||"主持人";status("正在连接 Realtime……");channel=client.channel("acho-network-test-"+room,{config:{broadcast:{self:false,ack:true}}});listen(channel);channel.subscribe(async s=>{if(s==="SUBSCRIBED"){status("Realtime 已连接 · 房间 "+room,true);$("connectedBox").classList.remove("hidden");$("roleTag").textContent=role;$("joinedRoom").textContent="房间 "+room;await channel.send({type:"broadcast",event:"test-event",payload:{kind:"join",role,name:nickname,at:new Date().toISOString()}});log("连接成功，已进入房间 "+room);}else if(s==="CHANNEL_ERROR"||s==="TIMED_OUT"||s==="CLOSED"){status("连接状态："+s,false);log("连接状态："+s);}});}
+$("create").onclick=async()=>{room=String(Math.floor(100000+Math.random()*900000));$("roomCode").textContent=room;$("hostRoom").classList.remove("hidden");$("create").disabled=true;await connect(room,"主持端","主持人");};
+$("copy").onclick=async()=>{try{await navigator.clipboard.writeText(room);log("房间码已复制")}catch{log("复制失败，请手动记录房间码")}};
+$("ping").onclick=()=>channel?.send({type:"broadcast",event:"test-event",payload:{kind:"ping",name:"主持端",message:"主持端实时通讯正常"}});
+$("join").onclick=async()=>{const code=$("roomInput").value.trim();nickname=$("nameInput").value.trim()||(mode==="screen"?"投屏测试设备":"玩家测试");if(!/^\d{6}$/.test(code)){alert("请输入正确的 6 位房间码");return}if(mode==="player"&&!$("nameInput").value.trim()){alert("请填写测试名字");return}await connect(code,mode==="screen"?"投屏端":"玩家端",nickname)};
+$("send").onclick=()=>channel?.send({type:"broadcast",event:"test-event",payload:{kind:"ping",name:nickname,message:mode+" 实时通讯正常"}});
+$("leave").onclick=async()=>{if(channel)await client.removeChannel(channel);channel=null;$("connectedBox").classList.add("hidden");$("hostRoom").classList.add("hidden");$("create").disabled=false;status("已断开");log("本设备已离开测试房间");};
+</script></body></html>
