@@ -5,7 +5,7 @@ const out=(x:unknown,s=200)=>new Response(JSON.stringify(x),{status:s,headers:{.
 const sha=async(s:string)=>{const d=await crypto.subtle.digest("SHA-256",new TextEncoder().encode(s));return [...new Uint8Array(d)].map(x=>x.toString(16).padStart(2,"0")).join("")};
 const eq=(a:string,b:string)=>a.length===b.length&&[...a].reduce((n,c,i)=>n|(c.charCodeAt(i)^b.charCodeAt(i)),0)===0;
 const rand=(n=24)=>[...crypto.getRandomValues(new Uint8Array(n))].map(x=>x.toString(16).padStart(2,"0")).join("");
-async function passHash(password:string,salt:string){const key=await crypto.subtle.importKey("raw",new TextEncoder().encode(password),"PBKDF2",false,["deriveBits"]);const bits=await crypto.subtle.deriveBits({name:"PBKDF2",salt:new TextEncoder().encode(salt),iterations:310000,hash:"SHA-256"},key,256);return [...new Uint8Array(bits)].map(x=>x.toString(16).padStart(2,"0")).join("")}
+async function passHash(password:string,salt:string,iterations=310000){const key=await crypto.subtle.importKey("raw",new TextEncoder().encode(password),"PBKDF2",false,["deriveBits"]);const bits=await crypto.subtle.deriveBits({name:"PBKDF2",salt:new TextEncoder().encode(salt),iterations,hash:"SHA-256"},key,256);return [...new Uint8Array(bits)].map(x=>x.toString(16).padStart(2,"0")).join("")}
 async function admin(token:string){if(!token)return false;const h=await sha(token);const {data,error}=await db.from("acho_admin_sessions").select("expires_at").eq("token_hash",h).maybeSingle();return !error&&!!data&&new Date(data.expires_at).getTime()>Date.now()}
 Deno.serve(async req=>{
  if(req.method==="OPTIONS")return new Response("ok",{headers:cors});
@@ -27,7 +27,10 @@ Deno.serve(async req=>{
   }
   if(action==="login"){
    const password=String(b.password||"");if(!cfg.initialized_at)return out({error:"not_initialized"},409);
-   const got=await passHash(password,String(cfg.password_salt||""));if(!eq(got,String(cfg.password_hash||"")))return out({error:"invalid_password"},403);
+   const salt=String(cfg.password_salt||""),stored=String(cfg.password_hash||"");let matchedIterations=0;
+   for(const iterations of [100000,120000,150000,200000,210000,310000]){const got=await passHash(password,salt,iterations);if(eq(got,stored)){matchedIterations=iterations;break;}}
+   if(!matchedIterations)return out({error:"invalid_password"},403);
+   if(matchedIterations!==310000){const upgraded=await db.from("acho_admin_config").update({password_hash:await passHash(password,salt,310000)}).eq("id",true);if(upgraded.error)throw upgraded.error;}
    const session=rand(32);const {error}=await db.from("acho_admin_sessions").insert({token_hash:await sha(session),expires_at:new Date(Date.now()+12*60*60*1000).toISOString()});if(error)throw error;
    return out({ok:true,session,expiresIn:43200});
   }
